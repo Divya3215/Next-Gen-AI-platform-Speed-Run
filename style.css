@@ -1,0 +1,60 @@
+/* Typography & Base */
+:root{--brand:#0f4c75;--accent:#3ab0ff;--muted:#7aa9c9;--bg:#041b2b;--surface:#071723}
+html,body{height:100%;background:#041b2b;color:#e2e8f0}
+* {box-sizing:border-box}
+
+/* Loader with motion */
+#site-loader{transition:opacity 0.24s ease,visibility 0.24s ease}
+#site-loader.hidden{opacity:0;visibility:hidden;pointer-events:none}
+
+/* Utility */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Micro-interactions: 150–200ms ease-out */
+button,a {transition:all 0.175s cubic-bezier(0.4,0.0,0.2,1)}
+button:hover,a:hover{transform:translateY(-1px)}
+
+/* Price cards */
+.price-card{transition:all 0.32s cubic-bezier(0.34,1.56,0.64,1)}
+.price-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+
+/* Feature Bento grid */
+.feature-bento{transition:all 0.2s ease-out}
+.feature-bento:hover{background:#0f4c75;border-color:var(--accent)}
+
+/* Feature Accordion */
+.feature-accordion button{transition:background 0.175s ease-out,color 0.175s ease-out}
+.feature-accordion button svg{transition:transform 0.32s cubic-bezier(0.34,1.56,0.64,1)}
+.feature-accordion .content.open button svg{transform:rotate(180deg)}
+.feature-accordion .content{transition:max-height 0.32s cubic-bezier(0.34,1.56,0.64,1)}
+
+/* SVG visibility helpers */
+.feature-icon,
+.accordion-icon,
+.hero-icon {
+  filter: invert(1) brightness(2);
+  opacity: 0.95;
+}
+.feature-icon{width:1.5rem;height:1.5rem}
+.accordion-icon{width:1.25rem;height:1.25rem}
+.hero-icon{width:1.25rem;height:1.25rem}
+
+/* Billing toggle: micro-motion */
+.toggle-knob{transition:transform 0.175s ease-out}
+
+/* Layout reflows: 300–400ms ease-in-out */
+#plans{display:grid;gap:1.5rem;grid-template-columns:1fr;transition:all 0.35s cubic-bezier(0.43,0.13,0.23,0.96)}
+@media(min-width:900px){#plans{grid-template-columns:repeat(3,1fr)}}
+
+#feature-grid{display:grid;gap:1.5rem;grid-template-columns:1fr;transition:all 0.35s cubic-bezier(0.43,0.13,0.23,0.96)}
+@media(min-width:768px){#feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){#feature-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* Semantic HTML */
+header,main,footer,section{display:block}
+
+/* Prevent horizontal overflow */
+body{overflow-x:hidden}
+
+/* Prefers reduced motion */
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

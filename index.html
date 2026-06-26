@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="description" content="Next-Gen AI automation platform with multi-currency pricing, responsive design, and premium features."/><meta name="robots" content="index,follow"/>
+<title>DataFlow AI — Enterprise Data Automation</title>
+<meta property="og:title" content="DataFlow AI - Enterprise Automation"/><meta property="og:description" content="Advanced AI-driven data automation platform with flexible, multi-currency pricing."/><meta property="og:type" content="website"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<script>window.tailwind={config:{theme:{extend:{colors:{primary:"#0f4c75",accent:"#3ab0ff",surface:"#071723",muted:"#7aa9c9"},fontFamily:{sans:["Inter","ui-sans-serif"],mono:["JetBrains Mono","monospace"]}}}}}</script>
+<script src="https://cdn.tailwindcss.com" defer></script><link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased bg-[#041b2b] text-slate-100">
+<div id="site-loader" class="fixed inset-0 z-50 flex items-center justify-center bg-[#071723]">
+<svg class="w-12 h-12 animate-spin text-accent" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" opacity="0.2"/><path d="M22 12a10 10 0 00-10-10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+</div>
+<header class="fixed top-0 w-full bg-[#071723] border-b border-slate-800 z-40">
+<div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"><a href="#" class="flex items-center gap-2 font-bold text-lg text-accent">DataFlow AI</a><nav class="hidden md:flex gap-6 text-sm text-slate-400"><a href="#features" class="hover:text-accent transition-colors">Features</a><a href="#pricing" class="hover:text-accent transition-colors">Pricing</a></nav></div>
+</header>
+<main id="main" class="pt-20">
+<section id="hero" class="max-w-6xl mx-auto px-6 py-16 text-center">
+<h1 class="text-4xl md:text-5xl font-bold mb-6">AI-Powered Data Automation at Scale</h1>
+<p class="text-lg text-slate-400 max-w-3xl mx-auto mb-8">Automate complex data workflows with intelligent AI agents. Transform your business without manual intervention.</p>
+<button class="inline-flex items-center justify-center gap-3 px-8 py-3 bg-accent text-[#041b2b] font-bold rounded-lg hover:scale-105 transition-transform duration-150">
+  <span>Get Started Free</span>
+  <img src="SVGs/arrow-trending-up.svg" alt="Trending up" class="hero-icon" />
+</button>
+</section>
+<section id="features" class="max-w-6xl mx-auto px-6 py-16">
+<h2 class="text-3xl font-bold text-center mb-12">Core Features</h2>
+<div id="feature-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+<section id="pricing" class="max-w-6xl mx-auto px-6 py-16">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+<div class="flex items-center gap-3"><label for="currency" class="sr-only">Currency</label><select id="currency" class="border border-slate-700 bg-[#071723] text-slate-100 rounded px-3 py-2" aria-label="Select currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="INR">INR</option></select></div>
+<div class="flex items-center gap-3"><span class="text-slate-300">Monthly</span><button id="billing-toggle" class="w-14 h-7 bg-slate-600 rounded-full relative transition-all duration-200 hover:bg-slate-500 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-[#041b2b]" role="switch" aria-checked="false"><span class="toggle-knob absolute w-6 h-6 bg-white rounded-full top-0.5 left-0.5 transition-transform duration-200 shadow-md"></span></button><span class="text-slate-300">Yearly</span><span class="text-accent text-sm font-bold ml-2">-20% OFF</span></div>
+</div>
+<h3 id="pricing-heading" class="sr-only">Pricing tiers</h3>
+<div id="plans" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+</section>
+<section class="max-w-6xl mx-auto px-6 py-16">
+<h2 class="text-2xl font-bold text-center mb-8">Trusted by Enterprise Teams</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center"><div><p class="text-3xl font-bold text-accent">10K+</p><p class="text-slate-400">Active Users</p></div><div><p class="text-3xl font-bold text-accent">99.9%</p><p class="text-slate-400">Uptime SLA</p></div><div><p class="text-3xl font-bold text-accent">500M</p><p class="text-slate-400">Records/Day</p></div><div><p class="text-3xl font-bold text-accent">24/7</p><p class="text-slate-400">Support</p></div></div>
+</section>
+</main>
+<footer class="bg-[#071723] border-t border-slate-800 py-8"><div class="max-w-6xl mx-auto px-6 text-center text-slate-500 text-sm">© 2026 DataFlow AI. All rights reserved.</div></footer>
+<script src="script.js" defer></script>
+</body>
+</html>
